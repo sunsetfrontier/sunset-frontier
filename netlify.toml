@@ -2,11 +2,6 @@
   publish = "."
 
 [[redirects]]
-  from = "/gallery-neighborhoods-cincinnati.html"
-  to = "/gallery.html"
-  status = 301
-
-[[redirects]]
   from = "/gallery-travels.html"
   to = "/gallery.html"
   status = 301
